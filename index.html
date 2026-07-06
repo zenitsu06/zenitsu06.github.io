@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Kauã de Sousa Oliveira Cavalcante, desenvolvedor Full-Stack.">
+  <meta name="theme-color" content="#050505">
+  <title>Kauã de Sousa | Desenvolvedor Full-Stack</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M18 46V18h7v11l10-11h9L32 31l13 15h-9L25 33v13z' fill='%232688ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Kauã de Sousa — início">
+      <span class="brand-icon" aria-hidden="true"><i class="fa-regular fa-user"></i></span>
+      <span>Kauã de Sousa</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a href="#inicio" data-i18n="navHome">Início</a>
+      <a href="#projetos" data-i18n="navProjects">Projetos</a>
+      <a href="#experiencia" data-i18n="navExperience">Experiência</a>
+      <a href="#habilidades" data-i18n="navSkills">Habilidades</a>
+      <a href="#formacao" data-i18n="navEducation">Formação</a>
+      <a href="#contato" data-i18n="navContact">Contato</a>
+    </nav>
+
+    <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">
+      <span class="active">PT</span><span aria-hidden="true">|</span><span>EN</span>
+    </button>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-frame reveal">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="gradient-title" data-i18n="heroTitle">Desenvolvimento Full-Stack com foco em Web, microsserviços, IA aplicada e automação</h1>
+          <p class="hero-lead" data-i18n="heroLead">Tiro ideias do papel e crio experiências digitais fluidas e claras.</p>
+          <p class="hero-support" data-i18n="heroSupport">Desenvolvo chatbots, APIs e sistemas completos que conectam pessoas, ideias e objetivos.</p>
+
+          <div class="hero-identity">
+            <h2>Kauã de Sousa Oliveira Cavalcante</h2>
+            <p data-i18n="role">Desenvolvedor Full-Stack</p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">
+              <span data-i18n="seeProjects">Ver projetos</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a class="button button-secondary" href="#contato">
+              <span data-i18n="contactMe">Fale comigo</span><i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a class="button button-secondary" href="assets/curriculo-kaua.pdf" download="Curriculo-Kaua-de-Sousa.pdf" id="resume-link">
+              <span data-i18n="downloadResume">Baixar currículo</span><i class="fa-solid fa-download" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait">
+          <img src="assets/kaua-profile.jpeg" alt="Kauã de Sousa Oliveira Cavalcante" width="1080" height="1350">
+        </figure>
+      </div>
+
+      <div class="hero-note reveal">
+        <strong data-i18n="heroNoteTitle">Construo soluções completas.</strong>
+        <p data-i18n="heroNoteText">Do front ao back, do banco à nuvem. Integro tecnologia, processos e pessoas para entregar valor real.</p>
+        <a href="#projetos" aria-label="Ir para projetos"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="projects section-shell" id="projetos" aria-labelledby="projects-title">
+      <header class="section-heading reveal">
+        <span class="section-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></span>
+        <div>
+          <h2 id="projects-title" class="gradient-title" data-i18n="projectsTitle">Projetos construídos durante minha jornada</h2>
+          <p data-i18n="projectsIntro">Explore tecnologias e categorias para encontrar soluções que despertem sua curiosidade.</p>
+        </div>
+      </header>
+
+      <div class="project-toolbar reveal">
+        <label class="search-box" for="project-search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <span class="sr-only" data-i18n="searchLabel">Buscar projetos</span>
+          <input id="project-search" type="search" placeholder="Buscar projetos..." data-i18n-placeholder="searchPlaceholder" autocomplete="off">
+        </label>
+        <div class="filters" role="group" aria-label="Filtros de projetos">
+          <button type="button" class="filter-button active" data-filter="all" data-i18n="filterAll">Todos</button>
+          <button type="button" class="filter-button" data-filter="web">Web</button>
+          <button type="button" class="filter-button" data-filter="python">Python</button>
+          <button type="button" class="filter-button" data-filter="sales" data-i18n="filterSales">Vendas</button>
+          <button type="button" class="filter-button" data-filter="education" data-i18n="filterEducation">Educação</button>
+          <button type="button" class="filter-button" data-filter="automation" data-i18n="filterAutomation">Automação</button>
+          <button type="button" class="filter-button" data-filter="systems" data-i18n="filterSystems">Sistemas</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card reveal" data-categories="web python education systems" data-search="sistema bibliotecário biblioteca gerenciamento library management html css python">
+          <div class="project-visual visual-library" aria-hidden="true">
+            <i class="fa-solid fa-book-open"></i>
+            <div class="code-lines"><span></span><span></span><span></span><span></span></div>
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div class="project-content">
+            <h3 data-i18n="projectLibraryTitle">Sistema bibliotecário</h3>
+            <p data-i18n="projectLibraryText">Sistema de gerenciamento de biblioteca.</p>
+            <ul class="tech-list" aria-label="Tecnologias">
+              <li><i class="fa-brands fa-html5"></i>HTML</li><li><i class="fa-brands fa-css3-alt"></i>CSS</li><li><i class="fa-brands fa-python"></i>Python</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-categories="web sales systems" data-search="loja virtual vendas catálogo carrinho checkout store sales catalog cart html css javascript">
+          <div class="project-visual visual-shop" aria-hidden="true">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <div class="shop-window"><span></span><span></span><span></span></div>
+          </div>
+          <div class="project-content">
+            <h3 data-i18n="projectStoreTitle">Loja virtual</h3>
+            <p data-i18n="projectStoreText">Catálogo, carrinho e checkout para vendas online.</p>
+            <ul class="tech-list" aria-label="Tecnologias">
+              <li><i class="fa-brands fa-html5"></i>HTML</li><li><i class="fa-brands fa-css3-alt"></i>CSS</li><li><i class="fa-brands fa-js"></i>JavaScript</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-categories="web python automation systems" data-search="dashboard administrativo controle envios entregas tempo real shipping delivery html css javascript python sql">
+          <div class="project-visual visual-dashboard" aria-hidden="true">
+            <div class="chart-line"><span></span><span></span><span></span><span></span></div>
+            <div class="chart-ring"></div>
+            <div class="dashboard-lines"><span></span><span></span><span></span></div>
+          </div>
+          <div class="project-content">
+            <h3 data-i18n="projectDashboardTitle">Dashboard administrativo</h3>
+            <p data-i18n="projectDashboardText">Controle de envios e entregas em tempo real.</p>
+            <ul class="tech-list" aria-label="Tecnologias">
+              <li><i class="fa-brands fa-html5"></i>HTML</li><li><i class="fa-brands fa-css3-alt"></i>CSS</li><li><i class="fa-brands fa-js"></i>JS</li><li><i class="fa-brands fa-python"></i>Python</li><li><i class="fa-solid fa-database"></i>SQL</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden data-i18n="emptyProjects">Nenhum projeto encontrado com esses filtros.</p>
+    </section>
+
+    <section class="experience section-shell" id="experiencia" aria-labelledby="experience-title">
+      <header class="section-heading reveal">
+        <span class="section-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+        <div><h2 id="experience-title" class="gradient-title" data-i18n="experienceTitle">Experiência</h2></div>
+      </header>
+
+      <div class="timeline">
+        <article class="experience-card reveal">
+          <span class="timeline-number">01</span>
+          <div class="experience-mark"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+          <div class="experience-summary">
+            <h3>QQTECH</h3>
+            <a href="https://www.quero-quero.com.br" target="_blank" rel="noreferrer">Lojas Quero-Quero <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <p data-i18n="qqIntro">Atuo no desenvolvimento de um sistema administrativo real para rastreamento de produtos, pedidos e entregas, utilizado por equipes internas.</p>
+          </div>
+          <ul class="experience-points">
+            <li data-i18n="qqPoint1">Desenvolvimento web com foco em usabilidade, desempenho e integração entre módulos.</li>
+            <li data-i18n="qqPoint2">Análise de dados com PostgreSQL e DBeaver para relatórios e tomada de decisão.</li>
+            <li data-i18n="qqPoint3">Integração de chatbot para atendimento e suporte automatizado.</li>
+          </ul>
+        </article>
+
+        <article class="experience-card reveal">
+          <span class="timeline-number">02</span>
+          <div class="experience-mark"><i class="fa-regular fa-hospital" aria-hidden="true"></i></div>
+          <div class="experience-summary">
+            <h3 data-i18n="sarahTitle">Rede de Hospitais de Reabilitação SARAH</h3>
+            <a href="https://www.sarah.br" target="_blank" rel="noreferrer">Rede SARAH <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            <p data-i18n="sarahIntro">Atuei em atividades administrativas, atendimento aos clientes e gestão eficiente de materiais e processos internos.</p>
+          </div>
+          <ul class="experience-points">
+            <li data-i18n="sarahPoint1">Gestão de estoque: controle, recebimento, conferência e organização de materiais.</li>
+            <li data-i18n="sarahPoint2">Enfermaria: apoio nas rotinas administrativas e no fluxo de atendimento.</li>
+            <li data-i18n="sarahPoint3">Atendimento: suporte aos clientes e encaminhamento ágil de demandas.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills section-shell" id="habilidades" aria-labelledby="skills-title">
+      <header class="section-heading reveal">
+        <span class="section-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></span>
+        <div><h2 id="skills-title" class="gradient-title" data-i18n="skillsTitle">Habilidades</h2></div>
+      </header>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-symbol"><i class="fa-solid fa-code"></i></span><div><p data-i18n="skillDevCategory">Desenvolvimento</p><h3 data-i18n="skillDevTitle">Web e back-end</h3></div></div>
+          <p data-i18n="skillDevText">Interfaces responsivas, serviços, sistemas e APIs.</p>
+          <ul class="skill-tools">
+            <li><i class="fa-brands fa-python"></i><span>Python</span></li><li><i class="fa-solid fa-bolt"></i><span>FastAPI</span></li><li><i class="fa-solid fa-flask"></i><span>Flask</span></li><li><i class="fa-brands fa-js"></i><span>JavaScript</span></li><li><i class="fa-brands fa-html5"></i><span>HTML5</span></li><li><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></li><li><i class="fa-brands fa-node-js"></i><span>Node.js</span></li><li><i class="fa-brands fa-react"></i><span>React</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-symbol"><i class="fa-solid fa-database"></i></span><div><p data-i18n="skillDataCategory">Dados e infraestrutura</p><h3 data-i18n="skillDataTitle">Banco de dados e DevOps</h3></div></div>
+          <p data-i18n="skillDataText">Análise, consultas, versionamento e publicação de projetos.</p>
+          <ul class="skill-tools">
+            <li><i class="fa-solid fa-database"></i><span>MySQL</span></li><li><i class="fa-solid fa-database"></i><span>PostgreSQL</span></li><li><i class="fa-solid fa-chart-simple"></i><span>DBeaver</span></li><li><i class="fa-brands fa-docker"></i><span>Docker</span></li><li><i class="fa-brands fa-git-alt"></i><span>Git</span></li><li><i class="fa-brands fa-github"></i><span>GitHub</span></li>
+          </ul>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-head"><span class="skill-symbol"><i class="fa-solid fa-brain"></i></span><div><p data-i18n="skillAiCategory">IA e automação</p><h3 data-i18n="skillAiTitle">Soluções inteligentes</h3></div></div>
+          <p data-i18n="skillAiText">Chatbots, automações e integrações para transformar processos.</p>
+          <ul class="skill-tools compact">
+            <li><i class="fa-solid fa-brain"></i><span data-i18n="toolAppliedAi">IA aplicada</span></li><li><i class="fa-regular fa-comments"></i><span>Chatbots</span></li><li><i class="fa-solid fa-plug"></i><span>APIs</span></li><li><i class="fa-solid fa-gears"></i><span data-i18n="toolAutomation">Automação</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="education section-shell" id="formacao" aria-labelledby="education-title">
+      <header class="education-heading reveal">
+        <p data-i18n="educationLabel">Formação e aprendizado</p>
+        <h2 id="education-title" class="gradient-title" data-i18n="educationTitle">Evolução contínua para transformar conhecimento em soluções.</h2>
+        <h3 data-i18n="educationSubheading">Formações</h3>
+      </header>
+
+      <div class="education-grid">
+        <article class="education-card reveal">
+          <div class="campus-image campus-udf"><h4 data-i18n="udfName">UDF — Centro Universitário do Distrito Federal</h4></div>
+          <div class="education-info"><i class="fa-solid fa-building-columns"></i><p data-i18n="udfCourse">Bacharelado em Engenharia de Software</p><span data-i18n="statusOngoing">Em andamento</span></div>
+        </article>
+        <article class="education-card reveal">
+          <div class="campus-image campus-senac-one"><h4>SENAC</h4></div>
+          <div class="education-info"><i class="fa-solid fa-building-columns"></i><p data-i18n="senacTechCourse">Técnico em Informática</p><span data-i18n="statusDone">Concluído</span></div>
+        </article>
+        <article class="education-card reveal">
+          <div class="campus-image campus-senac-two"><h4>SENAC</h4></div>
+          <div class="education-info"><i class="fa-solid fa-building-columns"></i><p data-i18n="senacWebCourse">Desenvolvimento de Sistemas Web</p><span data-i18n="statusDone">Concluído</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="footer-intro">
+      <strong>Kauã de Sousa Oliveira Cavalcante</strong>
+      <p data-i18n="footerTagline">Tecnologia e clareza para suas necessidades.</p>
+    </div>
+    <div class="footer-contact">
+      <div class="social-links">
+        <a href="https://github.com/zenitsu06" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/kaua-sousa-764813234/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/katakuri_06_06/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <a class="email-link" href="mailto:kaua01102004@gmail.com">kaua01102004@gmail.com</a>
+    </div>
+    <p class="copyright" data-i18n="copyright">© 2026 Kauã de Sousa Oliveira Cavalcante. Todos os direitos reservados.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
